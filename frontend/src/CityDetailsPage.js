@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 
 // MOVE ALL HELPER FUNCTIONS TO THE TOP
 const getAQILevel = (aqi) => {
@@ -40,7 +40,6 @@ const formatDate = (date) => {
 // NOW DEFINE THE COMPONENT
 const CityDetailsPage = ({ city, onBack, todayData, forecast }) => {
   const [userProfile, setUserProfile] = useState("general");
-  const [currentDate] = useState(new Date());
 
   if (!city) {
     return (
